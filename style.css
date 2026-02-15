@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+    margin: 0;
+    border: 0;
+    padding: 0;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+.addButton {
+    @apply w-auto h-auto p-2 rounded-lg bg-purple-600 text-white active:bg-white active:text-purple-600 border-4 border-purple-300 active:border-4 active:border-purple-600 cursor-pointer;
+}
+
+.cleanButton {
+    @apply w-auto h-auto p-2 rounded-lg border-4 border-red-300 bg-red-600 text-white active:bg-white active:text-red-600 active:border-4 active:border-red-600 cursor-pointer;
+}
+
+.notLoaded {
+    background-color: gray;
+}
